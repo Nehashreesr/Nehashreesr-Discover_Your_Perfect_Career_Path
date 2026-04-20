@@ -1,0 +1,4 @@
+project_id = "dmhmbkiwdnbeiwxzfkmo"
+
+[functions.career-predict]
+verify_jwt = false
